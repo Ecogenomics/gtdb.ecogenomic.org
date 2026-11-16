@@ -1,3 +1,71 @@
+## [2.60.1](https://github.com/Ecogenomics/gtdb.ecogenomic.org/compare/v2.60.0...v2.60.1) (2026-09-24)
+
+
+### Bug Fixes
+
+* **stats:** Correct release year for R232 from 2025 to 2026. ([505c70d](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/505c70d7491802b3a6e750d68c1989a4ea6c0480))
+
+# [2.60.0](https://github.com/Ecogenomics/gtdb.ecogenomic.org/compare/v2.59.0...v2.60.0) (2026-09-15)
+
+
+### Features
+
+* **plausible:** Update script. ([e1df795](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/e1df79510151670cd68bd76680f3e9a1ea1104f6))
+
+# [2.59.0](https://github.com/Ecogenomics/gtdb.ecogenomic.org/compare/v2.58.2...v2.59.0) (2026-09-02)
+
+
+### Features
+
+* **index:** Add automatic outage banner on API connection failure. ([ee8c93c](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/ee8c93ca9b5c45402c603fbf346b24a419137fa9))
+
+## [2.58.2](https://github.com/Ecogenomics/gtdb.ecogenomic.org/compare/v2.58.1...v2.58.2) (2026-09-01)
+
+
+### Bug Fixes
+
+* **index:** Remove database outage banner. ([3ad469d](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/3ad469dcb2e63018bddf6969eb987ac6c7a11ac1))
+
+
+### Reverts
+
+* **api:** Temporarily remove API call during downtime to allow building. ([ad0f1db](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/ad0f1dbf1aacc7d243993c6e1a87ffd26c5da5f6))
+
+## [2.58.1](https://github.com/Ecogenomics/gtdb.ecogenomic.org/compare/v2.58.0...v2.58.1) (2026-09-01)
+
+
+### Bug Fixes
+
+* **api:** Temporarily remove API call during downtime to allow building. ([ad2eb0f](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/ad2eb0f9fc0d165180ca18e3d61968b02862a8bf))
+
+# [2.58.0](https://github.com/Ecogenomics/gtdb.ecogenomic.org/compare/v2.57.2...v2.58.0) (2026-09-01)
+
+
+### Features
+
+* **banner:** Add database outage notification. ([77ca5a1](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/77ca5a1e807c5270a6b789c0f07548f3247915d2))
+
+## [2.57.2](https://github.com/Ecogenomics/gtdb.ecogenomic.org/compare/v2.57.1...v2.57.2) (2026-08-28)
+
+
+### Bug Fixes
+
+* **banner:** Remove database outage banner. ([6cbdcf1](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/6cbdcf1aa318c55cf31ad2145f87b593df6b5f2b))
+
+## [2.57.1](https://github.com/Ecogenomics/gtdb.ecogenomic.org/compare/v2.57.0...v2.57.1) (2026-08-27)
+
+
+### Bug Fixes
+
+* **banner:** Add DB outage notification. ([3b7fa65](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/3b7fa65ef6668d5533e03c0e607be3109b6094df))
+
+# [2.57.0](https://github.com/Ecogenomics/gtdb.ecogenomic.org/compare/v2.56.0...v2.57.0) (2026-07-24)
+
+
+### Features
+
+* **tree:** Activate external links to SandPiper. ([6549a64](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/6549a645475cb1b0d125b345dbee2109e978b567))
+
 # [2.56.0](https://github.com/Ecogenomics/gtdb.ecogenomic.org/compare/v2.55.1...v2.56.0) (2026-07-14)
 
 
