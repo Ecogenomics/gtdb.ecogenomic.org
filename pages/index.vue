@@ -47,6 +47,9 @@
           <div class="w-100 w-md-50" style="height: 50%">
             <AAULogo/>
           </div>
+          <div class="w-100 w-md-50" style="height: 50%">
+            <ElixirLogo/>
+          </div>
         </div>
 
       </div>
@@ -129,9 +132,11 @@ import TwitterFooter from "~/components/layout/TwitterFooter.vue";
 import BlueskyFooter from "~/components/layout/BlueskyFooter.vue";
 import {formatMaintenanceTime} from "~/assets/ts/common";
 import NotifyBarApiStatus from "~/components/index/NotifyBarApiStatus.vue";
+import ElixirLogo from "~/components/layout/ElixirLogo.vue";
 
 export default Vue.extend({
   components: {
+    ElixirLogo,
     NotifyBarApiStatus,
     AAULogo,
     ArcLogo, TwitterFooter,BlueskyFooter, GtdbRankHistogram, TwitterTimeline, UqLogo, AceLogo, NotifyBar},
