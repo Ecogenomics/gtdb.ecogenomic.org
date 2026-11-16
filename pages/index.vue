@@ -42,13 +42,13 @@
         <!-- Top right (logos stacked vertically) -->
         <div class="d-flex w-50">
           <div class="logo-stack logo-stack-right ml-auto mb-auto">
-            <div class="logo-item logo-item-wide">
+            <div class="logo-item logo-item-uq">
               <UqLogo/>
             </div>
-            <div class="logo-item logo-item-wide">
+            <div class="logo-item logo-item-aau">
               <AAULogo/>
             </div>
-            <div class="logo-item logo-item-tall">
+            <div class="logo-item logo-item-elixir">
               <ElixirLogo/>
             </div>
           </div>
@@ -73,10 +73,10 @@
         <!-- Bottom left (logos stacked vertically) -->
         <div class="d-flex w-50">
           <div class="logo-stack logo-stack-left mr-auto mt-auto">
-            <div class="logo-item logo-item-tall">
+            <div class="logo-item logo-item-ace">
               <AceLogo/>
             </div>
-            <div class="logo-item logo-item-wide">
+            <div class="logo-item logo-item-arc">
               <ArcLogo/>
             </div>
           </div>
@@ -205,12 +205,23 @@ export default Vue.extend({
   color: white;
 }
 
-/* Vertically stacked logos in the corners of the main page */
+/* Vertically stacked logos in the corners of the main page.
+   Each logo is sized by width (relative to the widest logo in its stack),
+   with the height following from the aspect ratio of its SVG. */
 .logo-stack {
   display: flex;
   flex-direction: column;
   width: 100%;
-  max-width: 230px;
+}
+
+.logo-stack-right {
+  max-width: 260px; /* width of the UQ logo */
+  align-items: flex-end;
+}
+
+.logo-stack-left {
+  max-width: 290px; /* width of the ARC logo */
+  align-items: flex-start;
 }
 
 .logo-item {
@@ -221,14 +232,32 @@ export default Vue.extend({
   margin-bottom: 0;
 }
 
-/* Wide, short logos (UQ, AAU, ARC) */
-.logo-item-wide {
-  height: 56px;
+.logo-item-uq {
+  width: 100%;
+  aspect-ratio: 204.09 / 53.58;
 }
 
-/* Squarer logos (Elixir, ACE) need more height to carry the same weight */
-.logo-item-tall {
-  height: 90px;
+/* 75% of the UQ logo */
+.logo-item-aau {
+  width: 75%;
+  aspect-ratio: 195.22 / 57;
+}
+
+/* 75% of the AAU logo */
+.logo-item-elixir {
+  width: 56.25%;
+  aspect-ratio: 367.16 / 228.22;
+}
+
+.logo-item-arc {
+  width: 100%;
+  aspect-ratio: 250.7 / 56;
+}
+
+/* 50% of the ARC logo */
+.logo-item-ace {
+  width: 50%;
+  aspect-ratio: 1445.49 / 1037.35;
 }
 
 /* Pin each logo to the outer edge of its stack */
@@ -241,20 +270,16 @@ export default Vue.extend({
 }
 
 @media (max-width: 767px) {
-  .logo-stack {
-    max-width: 140px;
+  .logo-stack-right {
+    max-width: 160px;
+  }
+
+  .logo-stack-left {
+    max-width: 180px;
   }
 
   .logo-item {
     margin-bottom: 8px;
-  }
-
-  .logo-item-wide {
-    height: 34px;
-  }
-
-  .logo-item-tall {
-    height: 56px;
   }
 }
 
