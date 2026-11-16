@@ -25,7 +25,7 @@
       <div class="d-flex mt-5 mx-5">
 
         <!-- Top left -->
-        <div class="d-flex w-50">
+        <div class="d-flex w-50 align-self-start">
           <GtdbRankHistogram
             :c="nBacC"
             :f="nBacF"
@@ -39,16 +39,18 @@
           </GtdbRankHistogram>
         </div>
 
-        <!-- Top right -->
+        <!-- Top right (logos stacked vertically) -->
         <div class="d-flex w-50">
-          <div class="w-100 w-md-50" style="height: 50%">
-            <UqLogo/>
-          </div>
-          <div class="w-100 w-md-50" style="height: 50%">
-            <AAULogo/>
-          </div>
-          <div class="w-100 w-md-50" style="height: 50%">
-            <ElixirLogo/>
+          <div class="logo-stack logo-stack-right ml-auto mb-auto">
+            <div class="logo-item logo-item-wide">
+              <UqLogo/>
+            </div>
+            <div class="logo-item logo-item-wide">
+              <AAULogo/>
+            </div>
+            <div class="logo-item logo-item-tall">
+              <ElixirLogo/>
+            </div>
           </div>
         </div>
 
@@ -68,23 +70,20 @@
       <!-- Bottom row -->
       <div class="d-flex mb-5 mx-5">
 
-        <!-- Bottom left -->
-        <div class=" d-block d-md-flex w-50">
-          <div class="w-50 w-md-50 mb-0 mt-auto" style="height: 70%">
-            <AceLogo/>
+        <!-- Bottom left (logos stacked vertically) -->
+        <div class="d-flex w-50">
+          <div class="logo-stack logo-stack-left mr-auto mt-auto">
+            <div class="logo-item logo-item-tall">
+              <AceLogo/>
+            </div>
+            <div class="logo-item logo-item-wide">
+              <ArcLogo/>
+            </div>
           </div>
-          <div class="w-100 w-md-50 mb-0 mt-auto" style="height: 70%">
-            <ArcLogo/>
-          </div>
-
-<!--          <div class="w-100 pb-2 pl-md-16" style="height: 50%;">-->
-<!--          </div>-->
-<!--          <div class="w-100 pt-2 pl-md-16" style="height: 50%;">-->
-<!--          </div>-->
         </div>
 
         <!-- Bottom right -->
-        <div class="d-flex w-50">
+        <div class="d-flex w-50 align-self-end">
           <GtdbRankHistogram
             :c="nArcC"
             :f="nArcF"
@@ -204,6 +203,59 @@ export default Vue.extend({
 
 .gtdbSecond {
   color: white;
+}
+
+/* Vertically stacked logos in the corners of the main page */
+.logo-stack {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 230px;
+}
+
+.logo-item {
+  margin-bottom: 14px;
+}
+
+.logo-item:last-child {
+  margin-bottom: 0;
+}
+
+/* Wide, short logos (UQ, AAU, ARC) */
+.logo-item-wide {
+  height: 56px;
+}
+
+/* Squarer logos (Elixir, ACE) need more height to carry the same weight */
+.logo-item-tall {
+  height: 90px;
+}
+
+/* Pin each logo to the outer edge of its stack */
+.logo-stack-right ::v-deep .logo {
+  background-position: top right;
+}
+
+.logo-stack-left ::v-deep .logo {
+  background-position: bottom left;
+}
+
+@media (max-width: 767px) {
+  .logo-stack {
+    max-width: 140px;
+  }
+
+  .logo-item {
+    margin-bottom: 8px;
+  }
+
+  .logo-item-wide {
+    height: 34px;
+  }
+
+  .logo-item-tall {
+    height: 56px;
+  }
 }
 
 @media (max-width: 575px) {
