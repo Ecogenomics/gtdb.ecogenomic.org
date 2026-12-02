@@ -4,7 +4,12 @@
   <div class="fill-height w-100 d-flex flex-column align-stretch">
 
     <!-- Main content -->
-    <div ref="gtdbmain" class="gtdb-main d-flex w-100 flex-grow-1 flex-column" style="min-height: 200px;">
+    <div
+      ref="gtdbmain"
+      class="gtdb-main d-flex w-100 flex-grow-1 flex-column"
+      :class="{ 'is-december': isDecember }"
+      style="min-height: 200px;"
+    >
 
       <!-- First row -->
       <div class="d-flex flex-column">
@@ -157,6 +162,7 @@ export default Vue.extend({
     }
   },
   data: () => ({
+    isDecember: false,
     /* Bacterial stats */
     nBacTot: 878998,
     nBacS: 189801,
@@ -180,6 +186,9 @@ export default Vue.extend({
     releaseVer: '11-RS232',
     releaseDate: '15th April 2026',
   }),
+  mounted() {
+    this.isDecember = new Date().getMonth() === 11
+  },
   methods: {
     formatTime(isoString: string) {
       return formatMaintenanceTime(isoString)
@@ -193,6 +202,10 @@ export default Vue.extend({
   background: url('~/assets/images/bg-lake-tree/bg-lake-tree.jpg') no-repeat center;
   background-size: cover;
   transition: all 0.25s ease-out;
+}
+
+.gtdb-main.is-december {
+  background-image: url('~/assets/images/bg-xmas-tree/bg-xmas-tree.jpg');
 }
 
 .gtdbHeader {

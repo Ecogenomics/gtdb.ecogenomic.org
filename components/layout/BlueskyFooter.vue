@@ -3,7 +3,7 @@
     <a href="https://bsky.app/profile/ace-gtdb.bsky.social" target="_blank" class="no-link d-flex align-center">
       <img src="@/assets/images/bluesky.svg" alt="Bluesky Logo" class="bluesky-icon" />
       <span class="ml-1">
-        @ace-gtdb.bsky.social
+        @ace-gtdb.bsky.social<template v-if="isDecember"> 🦌🛷</template>
       </span>
     </a>
   </div>
@@ -12,7 +12,14 @@
 <script lang="ts">
 import Vue from 'vue';
 
-export default Vue.extend({});
+export default Vue.extend({
+  data: () => ({
+    isDecember: false,
+  }),
+  mounted() {
+    this.isDecember = new Date().getMonth() === 11;
+  },
+});
 </script>
 
 <style scoped>
