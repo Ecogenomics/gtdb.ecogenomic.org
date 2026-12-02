@@ -4,7 +4,12 @@
   <div class="fill-height w-100 d-flex flex-column align-stretch">
 
     <!-- Main content -->
-    <div ref="gtdbmain" class="gtdb-main d-flex w-100 flex-grow-1 flex-column" style="min-height: 200px;">
+    <div
+      ref="gtdbmain"
+      class="gtdb-main d-flex w-100 flex-grow-1 flex-column"
+      :class="{ 'is-december': isDecember }"
+      style="min-height: 200px;"
+    >
 
       <!-- First row -->
       <div class="d-flex flex-column">
@@ -25,7 +30,7 @@
       <div class="d-flex mt-5 mx-5">
 
         <!-- Top left -->
-        <div class="d-flex w-50">
+        <div class="d-flex w-50 align-self-start">
           <GtdbRankHistogram
             :c="nBacC"
             :f="nBacF"
@@ -39,13 +44,18 @@
           </GtdbRankHistogram>
         </div>
 
-        <!-- Top right -->
+        <!-- Top right (logos stacked vertically) -->
         <div class="d-flex w-50">
-          <div class="w-100 w-md-50" style="height: 50%">
-            <UqLogo/>
-          </div>
-          <div class="w-100 w-md-50" style="height: 50%">
-            <AAULogo/>
+          <div class="logo-stack logo-stack-right ml-auto mb-auto">
+            <div class="logo-item logo-item-uq">
+              <UqLogo/>
+            </div>
+            <div class="logo-item logo-item-aau">
+              <AAULogo/>
+            </div>
+            <div class="logo-item logo-item-elixir">
+              <ElixirLogo/>
+            </div>
           </div>
         </div>
 
@@ -65,23 +75,20 @@
       <!-- Bottom row -->
       <div class="d-flex mb-5 mx-5">
 
-        <!-- Bottom left -->
-        <div class=" d-block d-md-flex w-50">
-          <div class="w-50 w-md-50 mb-0 mt-auto" style="height: 70%">
-            <AceLogo/>
+        <!-- Bottom left (logos stacked vertically) -->
+        <div class="d-flex w-50">
+          <div class="logo-stack logo-stack-left mr-auto mt-auto">
+            <div class="logo-item logo-item-ace">
+              <AceLogo/>
+            </div>
+            <div class="logo-item logo-item-arc">
+              <ArcLogo/>
+            </div>
           </div>
-          <div class="w-100 w-md-50 mb-0 mt-auto" style="height: 70%">
-            <ArcLogo/>
-          </div>
-
-<!--          <div class="w-100 pb-2 pl-md-16" style="height: 50%;">-->
-<!--          </div>-->
-<!--          <div class="w-100 pt-2 pl-md-16" style="height: 50%;">-->
-<!--          </div>-->
         </div>
 
         <!-- Bottom right -->
-        <div class="d-flex w-50">
+        <div class="d-flex w-50 align-self-end">
           <GtdbRankHistogram
             :c="nArcC"
             :f="nArcF"
@@ -129,9 +136,11 @@ import TwitterFooter from "~/components/layout/TwitterFooter.vue";
 import BlueskyFooter from "~/components/layout/BlueskyFooter.vue";
 import {formatMaintenanceTime} from "~/assets/ts/common";
 import NotifyBarApiStatus from "~/components/index/NotifyBarApiStatus.vue";
+import ElixirLogo from "~/components/layout/ElixirLogo.vue";
 
 export default Vue.extend({
   components: {
+    ElixirLogo,
     NotifyBarApiStatus,
     AAULogo,
     ArcLogo, TwitterFooter,BlueskyFooter, GtdbRankHistogram, TwitterTimeline, UqLogo, AceLogo, NotifyBar},
@@ -153,6 +162,7 @@ export default Vue.extend({
     }
   },
   data: () => ({
+    isDecember: false,
     /* Bacterial stats */
     nBacTot: 878998,
     nBacS: 189801,
@@ -176,6 +186,9 @@ export default Vue.extend({
     releaseVer: '11-RS232',
     releaseDate: '15th April 2026',
   }),
+  mounted() {
+    this.isDecember = new Date().getMonth() === 11
+  },
   methods: {
     formatTime(isoString: string) {
       return formatMaintenanceTime(isoString)
@@ -191,6 +204,10 @@ export default Vue.extend({
   transition: all 0.25s ease-out;
 }
 
+.gtdb-main.is-december {
+  background-image: url('~/assets/images/bg-xmas-tree/bg-xmas-tree.jpg');
+}
+
 .gtdbHeader {
   font-family: Bebas, serif;
   font-weight: bold;
@@ -199,6 +216,84 @@ export default Vue.extend({
 
 .gtdbSecond {
   color: white;
+}
+
+/* Vertically stacked logos in the corners of the main page.
+   Each logo is sized by width (relative to the widest logo in its stack),
+   with the height following from the aspect ratio of its SVG. */
+.logo-stack {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.logo-stack-right {
+  max-width: 260px; /* width of the UQ logo */
+  align-items: flex-end;
+}
+
+.logo-stack-left {
+  max-width: 290px; /* width of the ARC logo */
+  align-items: flex-start;
+}
+
+.logo-item {
+  margin-bottom: 14px;
+}
+
+.logo-item:last-child {
+  margin-bottom: 0;
+}
+
+.logo-item-uq {
+  width: 100%;
+  aspect-ratio: 204.09 / 53.58;
+}
+
+/* 75% of the UQ logo */
+.logo-item-aau {
+  width: 75%;
+  aspect-ratio: 195.22 / 57;
+}
+
+/* 75% of the AAU logo */
+.logo-item-elixir {
+  width: 56.25%;
+  aspect-ratio: 367.16 / 228.22;
+}
+
+.logo-item-arc {
+  width: 100%;
+  aspect-ratio: 250.7 / 56;
+}
+
+/* 50% of the ARC logo */
+.logo-item-ace {
+  width: 50%;
+  aspect-ratio: 1445.49 / 1037.35;
+}
+
+/* Pin each logo to the outer edge of its stack */
+.logo-stack-right ::v-deep .logo {
+  background-position: top right;
+}
+
+.logo-stack-left ::v-deep .logo {
+  background-position: bottom left;
+}
+
+@media (max-width: 767px) {
+  .logo-stack-right {
+    max-width: 160px;
+  }
+
+  .logo-stack-left {
+    max-width: 180px;
+  }
+
+  .logo-item {
+    margin-bottom: 8px;
+  }
 }
 
 @media (max-width: 575px) {
