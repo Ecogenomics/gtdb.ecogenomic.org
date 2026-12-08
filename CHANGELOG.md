@@ -1,3 +1,11 @@
+# [2.61.0](https://github.com/Ecogenomics/gtdb.ecogenomic.org/compare/v2.60.1...v2.61.0) (2026-12-02)
+
+
+### Features
+
+* add linkedin link to foot ([2b2cc6d](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/2b2cc6d7e0a87ff6e9b40385237dd864e08c4063))
+* automatically apply December holiday theme to homepage and footer ([6beaf61](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/6beaf6147fc2319bcd2bac7938c0dcc67670fe67))
+
 ## [2.60.1](https://github.com/Ecogenomics/gtdb.ecogenomic.org/compare/v2.60.0...v2.60.1) (2026-09-24)
 
 
