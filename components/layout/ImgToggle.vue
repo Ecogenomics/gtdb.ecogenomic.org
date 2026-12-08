@@ -6,8 +6,10 @@
   >
     <template v-slot:activator="{ on, attrs }">
       <v-img
+        :alt="alt"
         :lazy-src="preview"
         :max-width="previewMaxWidth"
+        :max-height="previewMaxHeight"
         :src="full"
         :width="previewWidth"
         class="img-toggle"
@@ -19,6 +21,7 @@
     <v-card>
       <v-card-text>
         <v-img
+          :alt="alt"
           :lazy-src="preview"
           :src="full"
           contain
@@ -55,10 +58,12 @@ import Vue from 'vue';
 
 export default Vue.extend({
   props: {
+    alt: String,
     full: String,
     preview: String,
     previewWidth: String,
     previewMaxWidth: String,
+    previewMaxHeight: String,
   },
   data: () => ({
     dialog: false,

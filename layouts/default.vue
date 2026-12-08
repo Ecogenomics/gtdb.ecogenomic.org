@@ -301,6 +301,13 @@ export default {
         },
         {
           icon: 'mdi-apps',
+          title: 'Release Information',
+          to: '/release-info',
+          nuxt: true,
+          external: false,
+        },
+        {
+          icon: 'mdi-apps',
           title: 'API',
           to: process.env.apiBase,
           nuxt: false,
