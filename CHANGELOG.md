@@ -1,3 +1,28 @@
+# [2.62.0](https://github.com/Ecogenomics/gtdb.ecogenomic.org/compare/v2.61.0...v2.62.0) (2026-12-08)
+
+
+### Bug Fixes
+
+* **about:** Update Maria and Pierre's affiliation links to AAU. Closes [#52](https://github.com/Ecogenomics/gtdb.ecogenomic.org/issues/52) ([7369d33](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/7369d33a071157ecec65fd32f0cdd60415516fe7))
+* **about:** Update wording. Resolves [#55](https://github.com/Ecogenomics/gtdb.ecogenomic.org/issues/55). ([cfe24a7](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/cfe24a720b9f7d2a370d2e848495fba19967cce8))
+* **genome:** API searches on canonical form for GID, update to reflect it. Closes [#20](https://github.com/Ecogenomics/gtdb.ecogenomic.org/issues/20) ([1357450](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/13574500007d7eb29fd780930ad0d8dd2366de76))
+* **genome:** Remove drop shadow on left card. Closes [#9](https://github.com/Ecogenomics/gtdb.ecogenomic.org/issues/9) ([25abf46](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/25abf461ee8cd5fd411b15fc933995dd8646b469))
+
+
+### Features
+
+* **about:** Update grant informationon About page. Closes [#55](https://github.com/Ecogenomics/gtdb.ecogenomic.org/issues/55) ([dd2e62f](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/dd2e62fc5297d9de05ff3be4339a1b70b1bc3531))
+* add linkedin link to foot ([a4ba0d1](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/a4ba0d106da697d6db3b1d9b42a5a7f421904839))
+* automatically apply December holiday theme to homepage and footer ([adfd373](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/adfd37374c876747f35ff1c6ca00c5457f7fac68))
+* **elixir-dk:** Add elixir DK logo ([6bfa963](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/6bfa96394e9f1539e776764d8e94751fdea6562c))
+* **genome:** Update styling to remove fill on chip components where no tooltip present. Closes [#54](https://github.com/Ecogenomics/gtdb.ecogenomic.org/issues/54) ([9faa1b9](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/9faa1b967cdecde7dbc6c70f1acb14b87437ae5d))
+* **genome:** Update styling to remove fill on chip components where no tooltip present. Closes [#54](https://github.com/Ecogenomics/gtdb.ecogenomic.org/issues/54) ([952ce7c](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/952ce7cf62f971e5c5a1a0bac546b6f903a9ca50))
+* **genome:** Update styling to remove fill on chip components where no tooltip present. Closes [#54](https://github.com/Ecogenomics/gtdb.ecogenomic.org/issues/54) ([c1af9a8](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/c1af9a85980c2564a7fa12c841601cc6661c8272))
+* **index:** Update position of logos. ([731eb06](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/731eb06cdf1fd29ee1ab0b229f53ca4f5456ab80))
+* **index:** Update position of logos. ([b6a9bf8](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/b6a9bf8e004b651a37fd15e16f86718d121b44ca))
+* **release-info:** Add "/release-info" page. Resolves [#2](https://github.com/Ecogenomics/gtdb.ecogenomic.org/issues/2). ([10ba110](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/10ba11045f654c7490f674f2230a12a885939c2f))
+* **tools/third-party:** Add PhylaChrome to third party tools. ([685948e](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/685948e31c3c88856856ddb38c50eb0b2b298379))
+
 # [2.61.0](https://github.com/Ecogenomics/gtdb.ecogenomic.org/compare/v2.60.1...v2.61.0) (2026-12-02)
 
 
