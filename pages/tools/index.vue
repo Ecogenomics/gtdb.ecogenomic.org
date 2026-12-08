@@ -74,6 +74,17 @@
               </td>
               <td><a href="https://sourmash.readthedocs.io/en/latest/" target="_blank">Homepage</a></td>
             </tr>
+
+            <tr>
+              <td>PhylaChrome</td>
+              <td>
+                A systematic and deterministic tool for assigning colours that capture taxonomic relationships in microbiome datasets
+              </td>
+              <td>
+                <a href="https://github.com/ParkinsonLab/PhylaChrome" target="_blank">GitHub</a>
+              </td>
+            </tr>
+
             </tbody>
           </template>
         </v-simple-table>
