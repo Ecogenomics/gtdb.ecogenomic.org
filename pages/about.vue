@@ -50,10 +50,9 @@
               (<a href="https://app.dimensions.ai/details/grant/grant.5129370" target="_blank">FL150100038</a>),
               a Future Fellowship (<a href="https://dataportal.arc.gov.au/NCGP/Web/Grant/Grant/FT170100213"
                                       target="_blank">FT170100213</a>),
-              and
               Discovery Projects
               (<a href="https://dataportal.arc.gov.au/NCGP/Web/Grant/Grant/DP220100900" target="_blank">DP220100900</a> and <a href="https://dataportal.arc.gov.au/NCGP/Web/Grant/Grant/DP250101508" target="_blank">DP250101508</a>),
-              and the Novo Nordisk Foundation (NNF25SA0105111), with the welcome assistance of <a
+              and the Novo Nordisk Foundation (NNF25SA0105111), with the welcomed assistance of <a
               href="https://research.uq.edu.au/research-support/research-management/funding-schemes/uq-internal-schemes"
               target="_blank">strategic funding from
               The University of Queensland.</a>
