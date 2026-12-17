@@ -210,6 +210,12 @@
               <td>Nick Youngblut</td>
               <td><a href="https://github.com/nick-youngblut/gtdb_to_taxdump" target="_blank">GitHub Repository</a></td>
             </tr>
+            <tr>
+              <td>gtdb_to_ncbi_taxonomy</td>
+              <td>Translate GTDB-Tk classifications into NCBI taxonomy, taxids, and submittable organism names using type strain priority.</td>
+              <td>Florian Plaza Oñate</td>
+              <td><a href="https://github.com/metagenopolis/gtdb_to_ncbi_taxonomy" target="_blank">GitHub Repository</a></td>
+            </tr>
             </tbody>
           </template>
         </v-simple-table>
