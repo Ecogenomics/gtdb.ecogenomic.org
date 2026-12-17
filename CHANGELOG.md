@@ -1,3 +1,10 @@
+# [2.63.0](https://github.com/Ecogenomics/gtdb.ecogenomic.org/compare/v2.62.0...v2.63.0) (2026-12-17)
+
+
+### Features
+
+* add gtdb_to_ncbi_taxonomy to 3rd party scripts ([f28942f](https://github.com/Ecogenomics/gtdb.ecogenomic.org/commit/f28942ffc0a8d900bdc4753fafe0567200525ad6))
+
 # [2.62.0](https://github.com/Ecogenomics/gtdb.ecogenomic.org/compare/v2.61.0...v2.62.0) (2026-12-08)
 
 
